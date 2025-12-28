@@ -1,0 +1,121 @@
+Intro to DSA:
+-------------
+-------------
+
+Do this before solving any problems:
+--------------------------------------
+
+1.Verify contraints - any rule like negative no will be there or what if two answer comes
+
+2.Intersting test cases - what if the array is null and only one value in the array
+
+3.Applying brute force
+
+Reducing time complexity O(N2) -> NlogN -> N -> logN
+
+1.Data structure:
+-----------------
+Data structure means how we are using time complexity and space complexity in the main memory
+orgainising the data effeciently during executing of program in the mainmemory(RAM)
+
+2.Database:
+-----------
+permanently storing large amount of data
+
+3.Data Warehouse:
+-----------------
+Storing legacy of data(history data like 2 years before user chatted messages)
+
+4.Big data:
+------------
+Making decision using these large amount of data(for eg: when you search on online it will mine the large amount of data from storage)
+
+
+Data structure topics:
+----------------------
+
+arrays,matrices,Linkedlists -> physical (like which we can see how it stores the data)
+
+stack,queue,trees,graph,hashing -> logical (it will also stores like physical but we will use some logic to create this data structures)
+
+
+Static Memory and Dynamic Memory:
+---------------------------------
+---------------------------------
+ - there is multiple segment in mainmemory that's how we do multi tasking
+
+ - in memory it will seperate 3 differnt parts HEAP , STACK , CODE SECTION
+
+ - in the stack it will store the variable and its storage basically it will allocate memory for it
+
+ - and in the stack memory the stacks will be seperated for each function the in stack memory
+ and its called main frame in the stacks so for each function there will be each mainframe in the stack memory
+
+- HEAP un orgainised memory , stack is in our control Directly we cannot access heap initially only way to do it to create a pointer
+
+- pointer is storing the address and its memory is 2bytes
+
+- basically the variable stored in stack and its value will be stored in the HEAP memory
+
+- Dynamic memory means we can allocate memory by user inputs
+
+
+FULL EXPLANATION OF TIME AND SPACE COMPLEXITY:
+
+ static memory and dynamic memory refer to two different ways of allocating and managing memory. Here's a concise comparison:
+
+Static Memory
+Definition: Memory is allocated at compile-time.
+Scope: Typically used for global variables, static variables, and arrays with fixed sizes.
+Lifetime: Exists throughout the program's execution (for global/static variables) or until the function ends (for local variables).
+Flexibility: Inflexible; the size must be known and fixed at compile-time.
+Management: Automatically managed by the compiler.
+Example:
+
+
+int arr[10]; // Static array with fixed size
+static int count = 0; // Static variable
+Dynamic Memory
+Definition: Memory is allocated at runtime using functions like malloc(), calloc(), or realloc().
+Scope: Memory is allocated on the heap and can be accessed via pointers.
+Lifetime: Exists until explicitly deallocated using free().
+Flexibility: Highly flexible; size can be determined during program execution.
+Management: Programmer is responsible for allocation and deallocation, which can lead to memory leaks if not handled properly.
+Example:
+
+int *arr = (int *)malloc(10 * sizeof(int)); // Dynamic array
+free(arr); // Deallocate memory
+
+
+Key Differences
+Aspect	Static Memory	Dynamic Memory
+Allocation Time	Compile-time	Runtime
+Memory Location	Stack (or Data Segment)	Heap
+Size Flexibility	Fixed	Adjustable
+Management	Automatic	Manual (via malloc/free)
+Risk	None (compiler-managed)	Risk of memory leaks
+Both have their use cases, and choosing between them depends on the specific requirements of your program.
+
+Pointers:
+---------
+---------
+
+pointer size:
+-------------
+pointer var -> int *p; it can only store address
+
+pointer size will be the same -> 2bytes for 16bit compiler(16/8 = 2byte) for int same as well
+
+to get that address use & like this int l; p = &l;
+
+
+structures:
+-----------
+-Kind of array but we can use combinely all data types like int,float,char 
+
+
+Arrays DSA
+----------
+-----------
+
+

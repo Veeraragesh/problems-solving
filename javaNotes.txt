@@ -1,0 +1,46 @@
+Data types in java:
+-------------------
+
+primitives:
+
+Byte 
+short
+int
+long
+char    - use single quotes 'c'
+float    - when mentioning give like this 19.99f
+double
+Boolean - true or false   
+
+non-primitives:
+
+String - "String"
+Array
+Class objects
+
+
+String comparing:
+-----------------
+
+when comparing strings its only will see equal of reference not values  
+
+so when comparing strings use this function
+
+
+f1.equals(f2);
+
+
+functions
+----------
+
+- we cannot call the function which is in the class without creating the objects
+
+- if we need to call that function we should use the STATIC in the class so we can call in the public static void main
+
+
+Stack memory and heap memory:
+
+Primitives - int, float.... are stores in stack memory (default values are 0)
+
+Non-primitives - string... are stores in heap memory (default values are null)
+
